@@ -43,9 +43,11 @@ DOMAIN-SUFFIX,bilivideo.com
 
 # Xiaohongshu
 DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,rnote.com
 DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,xhscdn.net
 DOMAIN-SUFFIX,rednotecdn.com
+
 
 # Qweather
 DOMAIN-SUFFIX,qweather.com
