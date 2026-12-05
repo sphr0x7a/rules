@@ -18,6 +18,7 @@
 .dl.google.com
 # Google Play
 .xn--ngstr-lra8j.com
+.ångströ.com
 
 # 1Password
 .cache.agilebits.com
