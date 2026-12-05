@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,r2.dev
 DOMAIN-SUFFIX,dl.google.com
 # Google Play
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+DOMAIN-SUFFIX,ångströ.com
 
 # 1Password
 DOMAIN-SUFFIX,cache.agilebits.com
