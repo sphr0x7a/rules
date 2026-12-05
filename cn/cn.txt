@@ -115,6 +115,12 @@
 # Kimi
 .moonshot.cn
 
+# iFlyTek
+.iflytek.com
+.zhixue.com
+.zzclass.com
+.changyan.com
+
 # ABC
 .abchina.com
 .abchina.com.cn
