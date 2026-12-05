@@ -43,9 +43,11 @@
 
 # Xiaohongshu
 +.xiaohongshu.com
++.rnote.com
 +.xhscdn.com
 +.xhscdn.net
 +.rednotecdn.com
+
 
 # Qweather
 +.qweather.com
