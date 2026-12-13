@@ -4,6 +4,10 @@
 # Cloudflare
 .cloudflare.com
 
+# Bing
+# .bing.com
+.bing.net
+
 # Pornhub
 .pornhub.com
 .pornhub.org
