@@ -4,6 +4,10 @@ DOMAIN-SUFFIX,github.io
 # Cloudflare
 DOMAIN-SUFFIX,cloudflare.com
 
+# Bing
+# .bing.com
+DOMAIN-SUFFIX,bing.net
+
 # Pornhub
 DOMAIN-SUFFIX,pornhub.com
 DOMAIN-SUFFIX,pornhub.org
