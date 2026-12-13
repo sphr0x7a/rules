@@ -159,6 +159,9 @@ DOMAIN-SUFFIX,guwendao.net
 # CN GOV
 DOMAIN-SUFFIX,gov.cn
 
+# 虎牙
+DOMAIN-SUFFIX,huya.com
+
 # Others
 DOMAIN-SUFFIX,chelaile.net.cn
 DOMAIN-SUFFIX,tliveapp.com
