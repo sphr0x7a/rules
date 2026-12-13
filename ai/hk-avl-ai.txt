@@ -1,3 +1,6 @@
+# Muse
+.muse.ai
+
 # Copilot
 .copilot.microsoft.com
 .edge.microsoft.com
