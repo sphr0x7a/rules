@@ -159,6 +159,9 @@
 # CN GOV
 .gov.cn
 
+# 虎牙
+.huya.com
+
 # Others
 .chelaile.net.cn
 .tliveapp.com
