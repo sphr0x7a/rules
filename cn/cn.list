@@ -48,12 +48,12 @@ DOMAIN-SUFFIX,xhscdn.com
 DOMAIN-SUFFIX,xhscdn.net
 DOMAIN-SUFFIX,rednotecdn.com
 
-
 # Qweather
 DOMAIN-SUFFIX,qweather.com
 
 # Shopping
 DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,jdcloud-oss.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,pinduoduo.com
