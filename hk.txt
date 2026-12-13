@@ -3,6 +3,9 @@
 .octopus-cards.com
 .octopus.queue-it.net
 
+# HKTVMall
+.hktvmall.com
+
 # Viu
 .viu.tv
 # .nowe.com
