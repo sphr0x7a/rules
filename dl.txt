@@ -44,6 +44,8 @@
 # APKs
 # APKPure
 +.winudf.com
++.cdnpure.com
++.pureapk.com
 # > F-Droid
 
 # Mega
