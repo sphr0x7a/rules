@@ -43,7 +43,7 @@
 
 # APKs
 # APKPure
-+.data.winudf.com
++.winudf.com
 # > F-Droid
 
 # Mega
