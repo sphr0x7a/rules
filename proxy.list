@@ -52,6 +52,9 @@ DOMAIN-SUFFIX,aconvert.com
 DOMAIN-SUFFIX,dbankcloud.eu
 DOMAIN-SUFFIX,dbankcloud.ru
 
+# Surge
+DOMAIN-SUFFIX,nssurge.com
+
 # Others
 DOMAIN-SUFFIX,kansuiun.com
 DOMAIN-SUFFIX,crashlytics.com
