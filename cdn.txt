@@ -125,6 +125,8 @@ img-s-msn-com.akamaized.net
 
 # Shopping
 # > Buy & Ship
+.cdn-1.buynship.com
+.cdn-2.buynship.com
 .buyandship.today
 .buyforyou.today
 
@@ -206,3 +208,4 @@ w3-reporting.reddit.com
 .growcdnssedge.com
 .sacdnssedge.com
 .download.gigabyte.com
+.tiqcdn.com
