@@ -40,6 +40,7 @@ DOMAIN-SUFFIX,usercontent.google.com
 DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,withgoogle.com
 
 # YouTube
 DOMAIN-SUFFIX,ytimg.com
@@ -85,6 +86,7 @@ DOMAIN-SUFFIX,files.1drv.com
 DOMAIN-SUFFIX,join.secure.skypeassets.com
 DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
 DOMAIN,img-s-msn-com.akamaized.net
+DOMAIN-SUFFIX,clarify.ms
 
 # Apple
 DOMAIN-SUFFIX,devimages-cdn.apple.com
