@@ -125,8 +125,8 @@ DOMAIN-SUFFIX,app-updates.agilebits.com
 
 # Shopping
 # > Buy & Ship
-DOMAIN-SUFFIX,cdn-1.buynship.com
-DOMAIN-SUFFIX,cdn-2.buynship.com
+DOMAIN-SUFFIX,b2c-cdn-1.buynship.com
+DOMAIN-SUFFIX,b2c-cdn-2.buynship.com
 DOMAIN-SUFFIX,buyandship.today
 DOMAIN-SUFFIX,buyforyou.today
 
