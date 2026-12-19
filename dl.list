@@ -42,10 +42,14 @@ DOMAIN-SUFFIX,fnbuilds.services
 DOMAIN-SUFFIX,dl.dropboxusercontent.com
 
 # APKs
-# APKPure
+# > APKPure
 DOMAIN-SUFFIX,winudf.com
 DOMAIN-SUFFIX,cdnpure.com
 DOMAIN-SUFFIX,pureapk.com
+# > APKMirror
+DOMAIN-SUFFIX,disqus.com
+DOMAIN-SUFFIX,disquscdn.com
+
 # > F-Droid
 
 # Mega
