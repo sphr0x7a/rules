@@ -209,3 +209,7 @@ w3-reporting.reddit.com
 +.sacdnssedge.com
 +.download.gigabyte.com
 +.tiqcdn.com
++.qlcdn.com
++.rubiconproject.com
++.pubmatic.com
++.casalemedia.com
