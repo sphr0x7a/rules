@@ -123,6 +123,11 @@ img-s-msn-com.akamaized.net
 +.downloads.1password.com
 +.app-updates.agilebits.com
 
+# Shopping
+# > Buy & Ship
++.buyandship.today
++.buyforyou.today
+
 # Reddit
 +.redditmedia.com
 +.redditstatic.com
