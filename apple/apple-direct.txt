@@ -16,6 +16,7 @@
 .icloud-content.com
 .mzstatic.com
 .weatherkit.apple.com
+.vod-ap-aoc.tv.apple.com
 .ksyuncdn.com
 .ks-cdn.com
 .qtlcdn.com
