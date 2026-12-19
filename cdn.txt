@@ -40,6 +40,7 @@
 +.googleadservices.com
 +.googlesyndication.com
 +.1e100.net
++.withgoogle.com
 
 # YouTube
 +.ytimg.com
@@ -85,6 +86,7 @@
 +.join.secure.skypeassets.com
 img-prod-cms-rt-microsoft-com.akamaized.net
 img-s-msn-com.akamaized.net
++.clarify.ms
 
 # Apple
 +.devimages-cdn.apple.com
