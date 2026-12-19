@@ -123,6 +123,11 @@ DOMAIN-SUFFIX,c.1password.com
 DOMAIN-SUFFIX,downloads.1password.com
 DOMAIN-SUFFIX,app-updates.agilebits.com
 
+# Shopping
+# > Buy & Ship
+DOMAIN-SUFFIX,buyandship.today
+DOMAIN-SUFFIX,buyforyou.today
+
 # Reddit
 DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com
