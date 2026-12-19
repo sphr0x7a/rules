@@ -52,6 +52,9 @@
 .dbankcloud.eu
 .dbankcloud.ru
 
+# Surge
+.nssurge.com
+
 # Others
 .kansuiun.com
 .crashlytics.com
