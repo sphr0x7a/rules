@@ -42,10 +42,14 @@
 .dl.dropboxusercontent.com
 
 # APKs
-# APKPure
+# > APKPure
 .winudf.com
 .cdnpure.com
 .pureapk.com
+# > APKMirror
+.disqus.com
+.disquscdn.com
+
 # > F-Droid
 
 # Mega
