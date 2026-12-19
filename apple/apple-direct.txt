@@ -17,6 +17,7 @@
 +.mzstatic.com
 +.weatherkit.apple.com
 +.vod-ap-aoc.tv.apple.com
++.vod-fa-aoc.tv.apple.com
 +.ksyuncdn.com
 +.ks-cdn.com
 +.qtlcdn.com
