@@ -125,8 +125,8 @@ img-s-msn-com.akamaized.net
 
 # Shopping
 # > Buy & Ship
-+.cdn-1.buynship.com
-+.cdn-2.buynship.com
++.b2c-cdn-1.buynship.com
++.b2c-cdn-2.buynship.com
 +.buyandship.today
 +.buyforyou.today
 
