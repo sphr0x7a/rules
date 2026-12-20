@@ -1,3 +1,8 @@
+# Gemini
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,geminiweb-pa.client6.google.com
+
+# Antigravity
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,antigravity.google
