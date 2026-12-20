@@ -50,8 +50,10 @@ DOMAIN-SUFFIX,pureapk.com
 # > APKMirror
 DOMAIN-SUFFIX,disqus.com
 DOMAIN-SUFFIX,disquscdn.com
-
 # > F-Droid
+
+# OpenAi
+DOMAIN-SUFFIX,persistent.oaistatic.com
 
 # Mega
 DOMAIN-SUFFIX,usercontent.mega.co.nz
