@@ -1,3 +1,8 @@
+# Gemini
 .gemini.google.com
 .gemini.gstatic.com
 .geminiweb-pa.client6.google.com
+
+# Antigravity
+.antigravity.google.com
+.antigravity.google
