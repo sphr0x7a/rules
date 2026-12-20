@@ -1,5 +1,6 @@
 # Gemini
 .gemini.google.com
+.gemini.google
 .gemini.gstatic.com
 .geminiweb-pa.client6.google.com
 
