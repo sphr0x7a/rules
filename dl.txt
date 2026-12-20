@@ -16,6 +16,7 @@
 
 # Google
 +.dl.google.com
++.storage.googleapis.com
 # Google Play
 +.xn--ngstr-lra8j.com
 +.ångströ.com
