@@ -130,6 +130,11 @@ img-s-msn-com.akamaized.net
 +.buyandship.today
 +.buyforyou.today
 
+# OpenAI
++.cdn.oaistatic.com
++.updates.oaistatic.com
++.sora-cdn.oaistatic.com
+
 # Reddit
 +.redditmedia.com
 +.redditstatic.com
