@@ -130,6 +130,11 @@ DOMAIN-SUFFIX,b2c-cdn-2.buynship.com
 DOMAIN-SUFFIX,buyandship.today
 DOMAIN-SUFFIX,buyforyou.today
 
+# OpenAI
+DOMAIN-SUFFIX,cdn.oaistatic.com
+DOMAIN-SUFFIX,updates.oaistatic.com
+DOMAIN-SUFFIX,sora-cdn.oaistatic.com
+
 # Reddit
 DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com
