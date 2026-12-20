@@ -50,8 +50,10 @@
 # > APKMirror
 +.disqus.com
 +.disquscdn.com
-
 # > F-Droid
+
+# OpenAi
++.persistent.oaistatic.com
 
 # Mega
 +.usercontent.mega.co.nz
