@@ -2,7 +2,7 @@
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.gstatic.com
-DOMAIN-SUFFIX,geminiweb-pa.client6.google.com
+DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com
 
 # Antigravity
 DOMAIN-SUFFIX,antigravity.google.com
