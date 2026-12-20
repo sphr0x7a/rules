@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,r2.dev
 
 # Google
 DOMAIN-SUFFIX,dl.google.com
+DOMAIN-SUFFIX,storage.googleapis.com
 # Google Play
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,ångströ.com
