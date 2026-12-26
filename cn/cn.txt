@@ -141,6 +141,8 @@
 .dbankcdn.com
 .dbankcdn.cn
 
+# DJI
+.djicdn.com
 # 歌曲寶
 .gequbao.com
 .gequbao.net
