@@ -8,6 +8,7 @@
 .keep.google.com
 .docs.google.com
 .translate.google.com
+.chromewebstore.google.com
 
 # Google Other Domains
 .google.com.hk
