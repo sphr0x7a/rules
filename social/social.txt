@@ -53,3 +53,6 @@
 
 # LinkedIn
 .linkedin.com
+
+# Skype
+.skype.com
