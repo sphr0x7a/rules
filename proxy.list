@@ -55,6 +55,9 @@ DOMAIN-SUFFIX,dbankcloud.ru
 # Surge
 DOMAIN-SUFFIX,nssurge.com
 
+# Azure
+DOMAIN-SUFFIX,azure.com
+
 # Others
 DOMAIN-SUFFIX,kansuiun.com
 DOMAIN-SUFFIX,crashlytics.com
