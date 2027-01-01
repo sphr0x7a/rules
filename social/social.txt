@@ -48,6 +48,9 @@
 .dcard.io
 .dcard.cc
 
+# Line
+.line-apps.com
+
 # Pinterest
 .pinterest.com
 
