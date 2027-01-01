@@ -28,6 +28,7 @@ DOMAIN-SUFFIX,downloads.1password.com
 DOMAIN-SUFFIX,app-updates.agilebits.com
 
 # Microsoft
+DOMAIN-SUFFIX,storage.live.com
 # OneDrive
 DOMAIN-SUFFIX,files.1drv.com
 
