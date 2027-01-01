@@ -28,6 +28,7 @@
 +.app-updates.agilebits.com
 
 # Microsoft
++.storage.live.com
 # OneDrive
 +.files.1drv.com
 
