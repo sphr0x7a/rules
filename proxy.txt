@@ -55,6 +55,9 @@
 # Surge
 +.nssurge.com
 
+# Azure
++.azure.com
+
 # Others
 +.kansuiun.com
 +.crashlytics.com
